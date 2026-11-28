@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Mackenzie King:",
-        "Kill",
-        "kill house",
-        "Raoul",
         "Raoul Charles",
         "Hal",
         "The HF-73,",
@@ -99,11 +95,13 @@
         "She",
         "her first",
         "Reynard",
-        "The Reynard"
+        "The Reynard",
+        "Newport–sunshine",
+        "line: The",
+        "Linking",
+        "station"
     ],
     "edges": [
-        "Legendary ===[duck]===> Tower: Legendary",
-        "The ===[shield:]===> The Shield",
         "Peziza: ===[peziza]===> large genus",
         "Most ===[members]===> this",
         "Ciliatocardium ===[ciliatum:]===> Ciliatocardium ciliatum,",
@@ -251,6 +249,8 @@
         "The ===[protests]===> continued",
         "Jane ===[beale:]===> Jane Beale",
         "She ===[made]===> her first",
-        "Reynard ===[02i:]===> The Reynard"
+        "Reynard ===[02i:]===> The Reynard",
+        "Newport–sunshine ===[railway]===> line: The",
+        "Linking ===[newport]===> station"
     ]
 }
