@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "aviation, holding",
-        "Shyampur",
         "constituency: Shyampur",
         "West",
         "Reservoir: West",
@@ -99,10 +97,11 @@
         "Cong",
         "FC–Hanoi rivalry:",
         "Secukinumab:",
-        "sold under"
+        "sold under",
+        "Pacenotes:",
+        "pacenotes are"
     ],
     "edges": [
-        "Ciliatocardium ===[ciliatum:]===> Ciliatocardium ciliatum,",
         "Interstate ===[280]===> (Ohio): Interstate",
         "Km) ===[auxiliary]===> Interstate Highway",
         "Intel ===[8283:]===> The Intel",
@@ -251,6 +250,7 @@
         "Newport–sunshine ===[railway]===> line: The",
         "Linking ===[newport]===> station",
         "Cong ===[hanoi]===> FC–Hanoi rivalry:",
-        "Secukinumab: ===[secukinumab,]===> sold under"
+        "Secukinumab: ===[secukinumab,]===> sold under",
+        "Pacenotes: ===[rallying,]===> pacenotes are"
     ]
 }
