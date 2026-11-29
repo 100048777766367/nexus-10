@@ -3,67 +3,67 @@
     "node_dna": {
         "identity": "100048777766367/nexus-10",
         "generation": "F10_THẬP_TOÀN_ĐẠI_VIÊN_MÃN",
-        "epoch": 147,
+        "epoch": 148,
         "architecture": "Indra_Cross_Attention_O(n^2)"
     },
-    "epoch": 147,
-    "timestamp": 1795886202,
-    "decision": 0.5167,
+    "epoch": 148,
+    "timestamp": 1795916804,
+    "decision": 0.4839,
     "transmuted_signals": {
         "retina": {
             "focal_matrix_2d": [
                 [
-                    0.5167,
-                    0.4833
+                    0.4839,
+                    0.5161
                 ],
                 [
-                    -0.0489,
-                    -0.0277
+                    0.0523,
+                    0.0295
                 ]
             ],
-            "zoom": 1.0167
+            "zoom": 1.0161
         },
         "cochlea": {
             "bandpass_filter_1d": [
-                29836.4084,
-                32886.1236
+                55088.0066,
+                45380.746
             ],
-            "freq_cutoff": 10334.0
+            "freq_cutoff": 9678.0
         },
         "tactile": {
-            "nociceptive_threshold": 0.0334,
+            "nociceptive_threshold": 0.0322,
             "pain_gain": 0.5
         },
         "olfactory": {
             "gpcr_affinity": [
-                29836.4084,
-                32886.1236,
-                38510.9834,
-                10987.042
+                55088.0066,
+                45380.746,
+                40155.6617,
+                32487.0159
             ],
             "toxicity_alert": false
         },
         "motor": {
             "action_vector": [
-                0.0167,
-                0.0167,
-                -0.766
+                -0.0161,
+                0.0161,
+                0.818
             ],
-            "state": "contract"
+            "state": "relax"
         },
         "neuron": {
             "stigmergic_trail": [
-                -0.0489,
-                -0.0277
+                0.0523,
+                0.0295
             ],
-            "cross_plasticity": 0.0258
+            "cross_plasticity": 0.0242
         },
         "shunya": {
             "vacuum_decay": 0.999,
             "collapse_to_zero": true
         },
         "monad": {
-            "monadic_reflection": 0.5167
+            "monadic_reflection": 0.4839
         }
     },
     "gossip_network": [
@@ -88,5 +88,5 @@
         "100048777766367/nexus-06",
         "100048777766367/shunya"
     ],
-    "quantum_cid": "9498ee3f70237277e8f7450310d782d3f342af7a1dbac62fdd35e92f1b5bee18e1c1908e6e72cff5e96d353123c3954c415bd940772bfebca9622e24b1f3a2a7"
+    "quantum_cid": "131a88ff8967ca0ba90fa52b6919199c741db9913d28ca938ad5be0947141a1419087daf6e82a7a912b24ff0ffec1fb8721e9fe91cb1eeabe84b3a8963c5ec1f"
 }

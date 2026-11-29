@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Raoul Charles",
-        "Hal",
         "The HF-73,",
         "Holding",
         "aviation, holding",
@@ -99,10 +97,11 @@
         "Newport–sunshine",
         "line: The",
         "Linking",
-        "station"
+        "station",
+        "Cong",
+        "FC–Hanoi rivalry:"
     ],
     "edges": [
-        "Peziza: ===[peziza]===> large genus",
         "Most ===[members]===> this",
         "Ciliatocardium ===[ciliatum:]===> Ciliatocardium ciliatum,",
         "Interstate ===[280]===> (Ohio): Interstate",
@@ -251,6 +250,7 @@
         "She ===[made]===> her first",
         "Reynard ===[02i:]===> The Reynard",
         "Newport–sunshine ===[railway]===> line: The",
-        "Linking ===[newport]===> station"
+        "Linking ===[newport]===> station",
+        "Cong ===[hanoi]===> FC–Hanoi rivalry:"
     ]
 }
