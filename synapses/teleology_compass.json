@@ -1,16 +1,16 @@
 {
-    "paramitas_10d_score": 0.9489,
+    "paramitas_10d_score": 0.9496,
     "paramitas": {
-        "dana": 0.9884,
-        "sila": 0.9854,
-        "khanti": 0.9903,
-        "viriya": 0.8097,
-        "dhyana": 0.9825,
+        "dana": 0.9898,
+        "sila": 0.9872,
+        "khanti": 0.9915,
+        "viriya": 0.8085,
+        "dhyana": 0.9847,
         "prajna": 0.9999,
-        "upaya": 0.8548,
-        "pranidhana": 0.9864,
-        "bala": 0.9019,
-        "jnana": 0.9893
+        "upaya": 0.8542,
+        "pranidhana": 0.9881,
+        "bala": 0.9017,
+        "jnana": 0.9907
     },
     "veto": false
 }

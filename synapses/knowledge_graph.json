@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "constituency: Shyampur",
-        "West",
-        "Reservoir: West",
-        "Carex",
         "Carex illota",
         "Native",
         "North America,",
@@ -99,11 +95,13 @@
         "Secukinumab:",
         "sold under",
         "Pacenotes:",
-        "pacenotes are"
+        "pacenotes are",
+        "Dhanya",
+        "Varghese: Dhanya",
+        "Her",
+        "television"
     ],
     "edges": [
-        "Interstate ===[280]===> (Ohio): Interstate",
-        "Km) ===[auxiliary]===> Interstate Highway",
         "Intel ===[8283:]===> The Intel",
         "Robert ===[roelofsen:]===> Robert Roelofsen",
         "Micropeltidaceae: ===[the]===> Micropeltidaceae are",
@@ -251,6 +249,8 @@
         "Linking ===[newport]===> station",
         "Cong ===[hanoi]===> FC–Hanoi rivalry:",
         "Secukinumab: ===[secukinumab,]===> sold under",
-        "Pacenotes: ===[rallying,]===> pacenotes are"
+        "Pacenotes: ===[rallying,]===> pacenotes are",
+        "Dhanya ===[mary]===> Varghese: Dhanya",
+        "Her ===[notable]===> television"
     ]
 }
