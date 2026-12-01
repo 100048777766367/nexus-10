@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Carex illota",
-        "Native",
         "North America,",
         "Sehnsucht:",
         "German noun",
@@ -99,10 +97,11 @@
         "Dhanya",
         "Varghese: Dhanya",
         "Her",
-        "television"
+        "television",
+        "Pointe-claire:",
+        "Quebec local"
     ],
     "edges": [
-        "Intel ===[8283:]===> The Intel",
         "Robert ===[roelofsen:]===> Robert Roelofsen",
         "Micropeltidaceae: ===[the]===> Micropeltidaceae are",
         "Moshik ===[roth:]===> Moshe Aharon",
@@ -251,6 +250,7 @@
         "Secukinumab: ===[secukinumab,]===> sold under",
         "Pacenotes: ===[rallying,]===> pacenotes are",
         "Dhanya ===[mary]===> Varghese: Dhanya",
-        "Her ===[notable]===> television"
+        "Her ===[notable]===> television",
+        "Pointe-claire: ===[pointe-claire]===> Quebec local"
     ]
 }
