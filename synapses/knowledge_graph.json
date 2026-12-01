@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "North America,",
-        "Sehnsucht:",
         "German noun",
         "Some",
         "use the",
@@ -99,10 +97,11 @@
         "Her",
         "television",
         "Pointe-claire:",
-        "Quebec local"
+        "Quebec local",
+        "Neufelderkoog:",
+        "municipality the"
     ],
     "edges": [
-        "Robert ===[roelofsen:]===> Robert Roelofsen",
         "Micropeltidaceae: ===[the]===> Micropeltidaceae are",
         "Moshik ===[roth:]===> Moshe Aharon",
         "Was ===[head]===> chef restaurant",
@@ -251,6 +250,7 @@
         "Pacenotes: ===[rallying,]===> pacenotes are",
         "Dhanya ===[mary]===> Varghese: Dhanya",
         "Her ===[notable]===> television",
-        "Pointe-claire: ===[pointe-claire]===> Quebec local"
+        "Pointe-claire: ===[pointe-claire]===> Quebec local",
+        "Neufelderkoog: ===[neufelderkoog]===> municipality the"
     ]
 }
