@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "German noun",
-        "Some",
-        "use the",
-        "Faisal–weizmann",
-        "The Faisal–Weizmann",
-        "Ross",
         "Ross Newhan",
         "2013",
         "China floods:",
@@ -99,12 +93,15 @@
         "Pointe-claire:",
         "Quebec local",
         "Neufelderkoog:",
-        "municipality the"
+        "municipality the",
+        "Diospyros",
+        "Diospyros kurzii",
+        "Grows",
+        "(100 ft)",
+        "Twigs",
+        "black"
     ],
     "edges": [
-        "Micropeltidaceae: ===[the]===> Micropeltidaceae are",
-        "Moshik ===[roth:]===> Moshe Aharon",
-        "Was ===[head]===> chef restaurant",
         "Molèdes: ===[molèdes]===> commune the",
         "Sylvicanthon: ===[sylvicanthon]===> genus beetles",
         "Soyez ===[amoureuses]===> vous serez",
@@ -251,6 +248,9 @@
         "Dhanya ===[mary]===> Varghese: Dhanya",
         "Her ===[notable]===> television",
         "Pointe-claire: ===[pointe-claire]===> Quebec local",
-        "Neufelderkoog: ===[neufelderkoog]===> municipality the"
+        "Neufelderkoog: ===[neufelderkoog]===> municipality the",
+        "Diospyros ===[kurzii:]===> Diospyros kurzii",
+        "Grows ===[metres]===> (100 ft)",
+        "Twigs ===[dry]===> black"
     ]
 }
