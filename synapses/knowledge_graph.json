@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Ross Newhan",
-        "2013",
         "China floods:",
         "Sichuan",
         "the hardes",
@@ -99,10 +97,11 @@
         "Grows",
         "(100 ft)",
         "Twigs",
-        "black"
+        "black",
+        "Przęsławek:",
+        "village the"
     ],
     "edges": [
-        "Molèdes: ===[molèdes]===> commune the",
         "Sylvicanthon: ===[sylvicanthon]===> genus beetles",
         "Soyez ===[amoureuses]===> vous serez",
         "Transmission ===[(low]===> EP): Transmission",
@@ -251,6 +250,7 @@
         "Neufelderkoog: ===[neufelderkoog]===> municipality the",
         "Diospyros ===[kurzii:]===> Diospyros kurzii",
         "Grows ===[metres]===> (100 ft)",
-        "Twigs ===[dry]===> black"
+        "Twigs ===[dry]===> black",
+        "Przęsławek: ===[przęsławek]===> village the"
     ]
 }
