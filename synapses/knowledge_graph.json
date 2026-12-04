@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "the hardes",
-        "2024",
-        "City Council",
-        "Riau",
         "The Riau",
         "Nils",
         "Nils Daulaire",
@@ -99,11 +95,13 @@
         "Przęsławek:",
         "village the",
         "Gentile",
-        "Gentile Budrioli,"
+        "Gentile Budrioli,",
+        "Harry",
+        "(athlete): John",
+        "Competed",
+        "3000 steeplechase"
     ],
     "edges": [
-        "Soyez ===[amoureuses]===> vous serez",
-        "Transmission ===[(low]===> EP): Transmission",
         "The ===[title]===> track cover",
         "University ===[georgia]===> (Tbilisi): The",
         "Djibo ===[bakary:]===> Djibo Bakary",
@@ -251,6 +249,8 @@
         "Grows ===[metres]===> (100 ft)",
         "Twigs ===[dry]===> black",
         "Przęsławek: ===[przęsławek]===> village the",
-        "Gentile ===[budrioli:]===> Gentile Budrioli,"
+        "Gentile ===[budrioli:]===> Gentile Budrioli,",
+        "Harry ===[ekman]===> (athlete): John",
+        "Competed ===[the]===> 3000 steeplechase"
     ]
 }
