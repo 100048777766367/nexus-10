@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "China floods:",
-        "Sichuan",
         "the hardes",
         "2024",
         "City Council",
@@ -99,10 +97,11 @@
         "Twigs",
         "black",
         "Przęsławek:",
-        "village the"
+        "village the",
+        "Gentile",
+        "Gentile Budrioli,"
     ],
     "edges": [
-        "Sylvicanthon: ===[sylvicanthon]===> genus beetles",
         "Soyez ===[amoureuses]===> vous serez",
         "Transmission ===[(low]===> EP): Transmission",
         "The ===[title]===> track cover",
@@ -251,6 +250,7 @@
         "Diospyros ===[kurzii:]===> Diospyros kurzii",
         "Grows ===[metres]===> (100 ft)",
         "Twigs ===[dry]===> black",
-        "Przęsławek: ===[przęsławek]===> village the"
+        "Przęsławek: ===[przęsławek]===> village the",
+        "Gentile ===[budrioli:]===> Gentile Budrioli,"
     ]
 }
