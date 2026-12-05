@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Armando Siri",
-        "Katharine",
-        "Katharine Moana",
         "Hengshan",
         "Yulin: Hengshan",
         "Vennes:",
@@ -99,11 +96,12 @@
         "Bakewell",
         "station: Bakewell",
         "Was",
-        "the"
+        "the",
+        "Fontainebleau–avon",
+        "Fontainebleau–Avon railway",
+        "kilometric"
     ],
     "edges": [
-        "Djibo ===[bakary:]===> Djibo Bakary",
-        "Bakary ===[was]===> the",
         "Kuttappan ===[was]===> Indian National",
         "Elected ===[member]===> the Legislative",
         "Decimiana ===[hebardi:]===> Decimiana hebardi",
@@ -251,6 +249,8 @@
         "Harry ===[ekman]===> (athlete): John",
         "Competed ===[the]===> 3000 steeplechase",
         "Bakewell ===[railway]===> station: Bakewell",
-        "Was ===[built]===> the"
+        "Was ===[built]===> the",
+        "Fontainebleau–avon ===[station:]===> Fontainebleau–Avon railway",
+        "The ===[station]===> kilometric"
     ]
 }
