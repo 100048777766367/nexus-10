@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "The Riau",
-        "Nils",
-        "Nils Daulaire",
-        "Armando",
         "Armando Siri",
         "Katharine",
         "Katharine Moana",
@@ -99,11 +95,13 @@
         "Harry",
         "(athlete): John",
         "Competed",
-        "3000 steeplechase"
+        "3000 steeplechase",
+        "Bakewell",
+        "station: Bakewell",
+        "Was",
+        "the"
     ],
     "edges": [
-        "The ===[title]===> track cover",
-        "University ===[georgia]===> (Tbilisi): The",
         "Djibo ===[bakary:]===> Djibo Bakary",
         "Bakary ===[was]===> the",
         "Kuttappan ===[was]===> Indian National",
@@ -251,6 +249,8 @@
         "Przęsławek: ===[przęsławek]===> village the",
         "Gentile ===[budrioli:]===> Gentile Budrioli,",
         "Harry ===[ekman]===> (athlete): John",
-        "Competed ===[the]===> 3000 steeplechase"
+        "Competed ===[the]===> 3000 steeplechase",
+        "Bakewell ===[railway]===> station: Bakewell",
+        "Was ===[built]===> the"
     ]
 }
