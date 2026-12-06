@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Bergheim commune",
-        "Lynnhaven",
-        "Lynnhaven Mall",
-        "Love: Christmas",
         "Baltona:",
         "Polish company",
         "Fayette,",
@@ -99,11 +95,13 @@
         "for his",
         "Ottopasuuna",
         "Ottopasuuna the",
-        "for the"
+        "for the",
+        "Strega",
+        "The Strega",
+        "Has",
+        "awarded annually"
     ],
     "edges": [
-        "Situated ===[along]===> the river",
-        "The ===[queen]===> Moulin Rouge:",
         "Jj72 ===[(album):]===> JJ72 the",
         "Was ===[released]===> August 2000",
         "Dick ===[thornburgh:]===> Richard Lewis",
@@ -251,6 +249,8 @@
         "Patrick ===[brammall:]===> Patrick Brammall",
         "Best ===[known]===> for his",
         "Ottopasuuna ===[(album):]===> Ottopasuuna the",
-        "The ===[influences]===> for the"
+        "The ===[influences]===> for the",
+        "Strega ===[prize:]===> The Strega",
+        "Has ===[been]===> awarded annually"
     ]
 }
