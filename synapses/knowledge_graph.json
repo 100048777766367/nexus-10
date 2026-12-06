@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Rainatou",
-        "Rainatou Sow",
-        "Bergheim,",
         "Bergheim commune",
         "Lynnhaven",
         "Lynnhaven Mall",
@@ -99,11 +96,12 @@
         "Patrick",
         "Patrick Brammall",
         "Best",
-        "for his"
+        "for his",
+        "Ottopasuuna",
+        "Ottopasuuna the",
+        "for the"
     ],
     "edges": [
-        "Decimiana ===[hebardi:]===> Decimiana hebardi",
-        "Boldecker ===[land:]===> Boldecker Land",
         "Situated ===[along]===> the river",
         "The ===[queen]===> Moulin Rouge:",
         "Jj72 ===[(album):]===> JJ72 the",
@@ -251,6 +249,8 @@
         "Fontainebleau–avon ===[station:]===> Fontainebleau–Avon railway",
         "The ===[station]===> kilometric",
         "Patrick ===[brammall:]===> Patrick Brammall",
-        "Best ===[known]===> for his"
+        "Best ===[known]===> for his",
+        "Ottopasuuna ===[(album):]===> Ottopasuuna the",
+        "The ===[influences]===> for the"
     ]
 }
