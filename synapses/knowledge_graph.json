@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Hengshan",
-        "Yulin: Hengshan",
-        "Vennes:",
-        "commune the",
         "Rainatou",
         "Rainatou Sow",
         "Bergheim,",
@@ -99,11 +95,13 @@
         "the",
         "Fontainebleau–avon",
         "Fontainebleau–Avon railway",
-        "kilometric"
+        "kilometric",
+        "Patrick",
+        "Patrick Brammall",
+        "Best",
+        "for his"
     ],
     "edges": [
-        "Kuttappan ===[was]===> Indian National",
-        "Elected ===[member]===> the Legislative",
         "Decimiana ===[hebardi:]===> Decimiana hebardi",
         "Boldecker ===[land:]===> Boldecker Land",
         "Situated ===[along]===> the river",
@@ -251,6 +249,8 @@
         "Bakewell ===[railway]===> station: Bakewell",
         "Was ===[built]===> the",
         "Fontainebleau–avon ===[station:]===> Fontainebleau–Avon railway",
-        "The ===[station]===> kilometric"
+        "The ===[station]===> kilometric",
+        "Patrick ===[brammall:]===> Patrick Brammall",
+        "Best ===[known]===> for his"
     ]
 }
