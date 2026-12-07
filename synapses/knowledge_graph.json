@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Baltona:",
-        "Polish company",
-        "Fayette,",
-        "Fayette town",
         "was 1,160",
         "Queiróz: Francisco",
         "Clevin",
@@ -99,11 +95,13 @@
         "Strega",
         "The Strega",
         "Has",
-        "awarded annually"
+        "awarded annually",
+        "Jones",
+        "United States",
+        "Veteran",
+        "War was"
     ],
     "edges": [
-        "Jj72 ===[(album):]===> JJ72 the",
-        "Was ===[released]===> August 2000",
         "Dick ===[thornburgh:]===> Richard Lewis",
         "San ===[jacinto]===> Day: San",
         "Was ===[the]===> final battle",
@@ -251,6 +249,8 @@
         "Ottopasuuna ===[(album):]===> Ottopasuuna the",
         "The ===[influences]===> for the",
         "Strega ===[prize:]===> The Strega",
-        "Has ===[been]===> awarded annually"
+        "Has ===[been]===> awarded annually",
+        "Jones ===[was]===> United States",
+        "Veteran ===[world]===> War was"
     ]
 }
