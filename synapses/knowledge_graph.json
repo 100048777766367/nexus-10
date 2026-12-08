@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Clevin Finley",
-        "Ayler",
-        "Ayler Records",
         "Dewsbury",
         "railway station:",
         "Opened",
@@ -99,11 +96,12 @@
         "War was",
         "World",
         "(film): World",
-        "stars John"
+        "stars John",
+        "Hope",
+        "Lady Peace",
+        "third single"
     ],
     "edges": [
-        "Was ===[the]===> final battle",
-        "Rienz: ===[the]===> Rienz river",
         "Its ===[source]===> located 2,180",
         "Amphipterygium: ===[amphipterygium]===> small genus",
         "Boldhusgade: ===[boldhusgade]===> short, cobbled",
@@ -251,6 +249,8 @@
         "Jones ===[was]===> United States",
         "Veteran ===[world]===> War was",
         "World ===[premiere]===> (film): World",
-        "The ===[film]===> stars John"
+        "The ===[film]===> stars John",
+        "Hope ===[(our]===> Lady Peace",
+        "Was ===[the]===> third single"
     ]
 }
