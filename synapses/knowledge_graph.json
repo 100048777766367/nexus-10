@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "was 1,160",
-        "Queiróz: Francisco",
-        "Clevin",
         "Clevin Finley",
         "Ayler",
         "Ayler Records",
@@ -99,11 +96,12 @@
         "Jones",
         "United States",
         "Veteran",
-        "War was"
+        "War was",
+        "World",
+        "(film): World",
+        "stars John"
     ],
     "edges": [
-        "Dick ===[thornburgh:]===> Richard Lewis",
-        "San ===[jacinto]===> Day: San",
         "Was ===[the]===> final battle",
         "Rienz: ===[the]===> Rienz river",
         "Its ===[source]===> located 2,180",
@@ -251,6 +249,8 @@
         "Strega ===[prize:]===> The Strega",
         "Has ===[been]===> awarded annually",
         "Jones ===[was]===> United States",
-        "Veteran ===[world]===> War was"
+        "Veteran ===[world]===> War was",
+        "World ===[premiere]===> (film): World",
+        "The ===[film]===> stars John"
     ]
 }
