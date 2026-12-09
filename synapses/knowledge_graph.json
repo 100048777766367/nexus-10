@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Dewsbury",
-        "railway station:",
         "Opened",
         "and closed",
         "Khoobsurat",
@@ -99,10 +97,11 @@
         "stars John",
         "Hope",
         "Lady Peace",
-        "third single"
+        "third single",
+        "Guoduxi",
+        "Guoduxi station"
     ],
     "edges": [
-        "Its ===[source]===> located 2,180",
         "Amphipterygium: ===[amphipterygium]===> small genus",
         "Boldhusgade: ===[boldhusgade]===> short, cobbled",
         "Runs ===[from]===> Ved Stranden",
@@ -251,6 +250,7 @@
         "World ===[premiere]===> (film): World",
         "The ===[film]===> stars John",
         "Hope ===[(our]===> Lady Peace",
-        "Was ===[the]===> third single"
+        "Was ===[the]===> third single",
+        "Guoduxi ===[station:]===> Guoduxi station"
     ]
 }
