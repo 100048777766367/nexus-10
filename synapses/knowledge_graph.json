@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Opened",
-        "and closed",
         "Khoobsurat",
         "film): Khoobsurat",
         "Beautiful)",
@@ -99,10 +97,11 @@
         "Lady Peace",
         "third single",
         "Guoduxi",
-        "Guoduxi station"
+        "Guoduxi station",
+        "Farmers",
+        "Merchants Savings"
     ],
     "edges": [
-        "Amphipterygium: ===[amphipterygium]===> small genus",
         "Boldhusgade: ===[boldhusgade]===> short, cobbled",
         "Runs ===[from]===> Ved Stranden",
         "Francesco ===[gostoli:]===> Francesco Gostoli",
@@ -251,6 +250,7 @@
         "The ===[film]===> stars John",
         "Hope ===[(our]===> Lady Peace",
         "Was ===[the]===> third single",
-        "Guoduxi ===[station:]===> Guoduxi station"
+        "Guoduxi ===[station:]===> Guoduxi station",
+        "Farmers ===[and]===> Merchants Savings"
     ]
 }
