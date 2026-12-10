@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Khoobsurat",
-        "film): Khoobsurat",
-        "Beautiful)",
         "Indian Hindi-language",
         "directed Shash",
         "Linda",
@@ -99,11 +96,12 @@
         "Guoduxi",
         "Guoduxi station",
         "Farmers",
-        "Merchants Savings"
+        "Merchants Savings",
+        "Insan:",
+        "(transl",
+        "Human)"
     ],
     "edges": [
-        "Boldhusgade: ===[boldhusgade]===> short, cobbled",
-        "Runs ===[from]===> Ved Stranden",
         "Francesco ===[gostoli:]===> Francesco Gostoli",
         "Has ===[written]===> great number",
         "Then ===[came]===> You",
@@ -251,6 +249,8 @@
         "Hope ===[(our]===> Lady Peace",
         "Was ===[the]===> third single",
         "Guoduxi ===[station:]===> Guoduxi station",
-        "Farmers ===[and]===> Merchants Savings"
+        "Farmers ===[and]===> Merchants Savings",
+        "Insan: ===[insan]===> (transl",
+        "Human) ===[2005]===> Indian Hindi-language"
     ]
 }
