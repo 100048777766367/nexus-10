@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Indian Hindi-language",
-        "directed Shash",
         "Linda",
         "Bennett: Linda",
         "Goldie",
@@ -99,10 +97,11 @@
         "Merchants Savings",
         "Insan:",
         "(transl",
-        "Human)"
+        "Human)",
+        "Benjamin",
+        "Benjamin Sulimani"
     ],
     "edges": [
-        "Francesco ===[gostoli:]===> Francesco Gostoli",
         "Has ===[written]===> great number",
         "Then ===[came]===> You",
         "Song): ===[\"then]===> Came You\"",
@@ -251,6 +250,7 @@
         "Guoduxi ===[station:]===> Guoduxi station",
         "Farmers ===[and]===> Merchants Savings",
         "Insan: ===[insan]===> (transl",
-        "Human) ===[2005]===> Indian Hindi-language"
+        "Human) ===[2005]===> Indian Hindi-language",
+        "Benjamin ===[sulimani:]===> Benjamin Sulimani"
     ]
 }
