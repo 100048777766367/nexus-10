@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Goldie",
-        "Goldie Vance",
         "Better",
         "Ready: Better",
         "produced guitarist",
@@ -99,10 +97,11 @@
         "Benjamin",
         "Benjamin Sulimani",
         "Donald",
-        "Goin' Quackers:"
+        "Goin' Quackers:",
+        "Bolaños",
+        "The Bolaños"
     ],
     "edges": [
-        "Then ===[came]===> You",
         "Song): ===[\"then]===> Came You\"",
         "From ===[their]===> album",
         "Chollima-091: ===[the]===> Chollima-091 (Korean:",
@@ -251,6 +250,7 @@
         "Insan: ===[insan]===> (transl",
         "Human) ===[2005]===> Indian Hindi-language",
         "Benjamin ===[sulimani:]===> Benjamin Sulimani",
-        "Donald ===[duck:]===> Goin' Quackers:"
+        "Donald ===[duck:]===> Goin' Quackers:",
+        "Bolaños ===[river:]===> The Bolaños"
     ]
 }
