@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Linda",
-        "Bennett: Linda",
         "Goldie",
         "Goldie Vance",
         "Better",
@@ -99,10 +97,11 @@
         "(transl",
         "Human)",
         "Benjamin",
-        "Benjamin Sulimani"
+        "Benjamin Sulimani",
+        "Donald",
+        "Goin' Quackers:"
     ],
     "edges": [
-        "Has ===[written]===> great number",
         "Then ===[came]===> You",
         "Song): ===[\"then]===> Came You\"",
         "From ===[their]===> album",
@@ -251,6 +250,7 @@
         "Farmers ===[and]===> Merchants Savings",
         "Insan: ===[insan]===> (transl",
         "Human) ===[2005]===> Indian Hindi-language",
-        "Benjamin ===[sulimani:]===> Benjamin Sulimani"
+        "Benjamin ===[sulimani:]===> Benjamin Sulimani",
+        "Donald ===[duck:]===> Goin' Quackers:"
     ]
 }
