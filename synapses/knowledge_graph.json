@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Better",
-        "Ready: Better",
         "produced guitarist",
         "Dar",
         "Dar Lasram",
@@ -99,10 +97,11 @@
         "Donald",
         "Goin' Quackers:",
         "Bolaños",
-        "The Bolaños"
+        "The Bolaños",
+        "Stone",
+        "Edward Daniel"
     ],
     "edges": [
-        "Song): ===[\"then]===> Came You\"",
         "From ===[their]===> album",
         "Chollima-091: ===[the]===> Chollima-091 (Korean:",
         "Lamaline: ===[lamaline]===> town the",
@@ -251,6 +250,7 @@
         "Human) ===[2005]===> Indian Hindi-language",
         "Benjamin ===[sulimani:]===> Benjamin Sulimani",
         "Donald ===[duck:]===> Goin' Quackers:",
-        "Bolaños ===[river:]===> The Bolaños"
+        "Bolaños ===[river:]===> The Bolaños",
+        "Stone ===[(baseball):]===> Edward Daniel"
     ]
 }
