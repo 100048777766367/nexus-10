@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Located",
-        "Street",
-        "Walter",
         "Walter Norman",
         "Peery",
         "Peery Lake",
@@ -99,11 +96,12 @@
         "Edward Daniel",
         "John",
         "(aviation artist):",
-        "only full-time"
+        "only full-time",
+        "Pagham",
+        "Club Ground:",
+        "recorded club"
     ],
     "edges": [
-        "Lamaline: ===[lamaline]===> town the",
-        "The ===[town]===> had population",
         "Mataranga ===[family:]===> The Matranga,",
         "Assault ===[engineering]===> Brigades: Assault",
         "Capitol ===[hill,]===> Denver: The",
@@ -251,6 +249,8 @@
         "Bolaños ===[river:]===> The Bolaños",
         "Stone ===[(baseball):]===> Edward Daniel",
         "John ===[yale]===> (aviation artist):",
-        "Was ===[canada's]===> only full-time"
+        "Was ===[canada's]===> only full-time",
+        "Pagham ===[cricket]===> Club Ground:",
+        "The ===[first]===> recorded club"
     ]
 }
