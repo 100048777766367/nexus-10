@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "produced guitarist",
-        "Dar",
-        "Dar Lasram",
         "Located",
         "Street",
         "Walter",
@@ -99,11 +96,12 @@
         "Bolaños",
         "The Bolaños",
         "Stone",
-        "Edward Daniel"
+        "Edward Daniel",
+        "John",
+        "(aviation artist):",
+        "only full-time"
     ],
     "edges": [
-        "From ===[their]===> album",
-        "Chollima-091: ===[the]===> Chollima-091 (Korean:",
         "Lamaline: ===[lamaline]===> town the",
         "The ===[town]===> had population",
         "Mataranga ===[family:]===> The Matranga,",
@@ -251,6 +249,8 @@
         "Benjamin ===[sulimani:]===> Benjamin Sulimani",
         "Donald ===[duck:]===> Goin' Quackers:",
         "Bolaños ===[river:]===> The Bolaños",
-        "Stone ===[(baseball):]===> Edward Daniel"
+        "Stone ===[(baseball):]===> Edward Daniel",
+        "John ===[yale]===> (aviation artist):",
+        "Was ===[canada's]===> only full-time"
     ]
 }
