@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Walter Norman",
-        "Peery",
         "Peery Lake",
         "2016",
         "Cup final:",
@@ -99,10 +97,11 @@
         "only full-time",
         "Pagham",
         "Club Ground:",
-        "recorded club"
+        "recorded club",
+        "Oakdale",
+        "School (Medford,"
     ],
     "edges": [
-        "Mataranga ===[family:]===> The Matranga,",
         "Assault ===[engineering]===> Brigades: Assault",
         "Capitol ===[hill,]===> Denver: The",
         "Reggie ===[sears:]===> Reggie King",
@@ -251,6 +250,7 @@
         "John ===[yale]===> (aviation artist):",
         "Was ===[canada's]===> only full-time",
         "Pagham ===[cricket]===> Club Ground:",
-        "The ===[first]===> recorded club"
+        "The ===[first]===> recorded club",
+        "Oakdale ===[middle]===> School (Medford,"
     ]
 }
