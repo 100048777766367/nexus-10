@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Peery Lake",
-        "2016",
         "Cup final:",
         "2019",
         "Blue Hose",
@@ -99,10 +97,11 @@
         "Club Ground:",
         "recorded club",
         "Oakdale",
-        "School (Medford,"
+        "School (Medford,",
+        "Hazel",
+        "Peace: Hazel"
     ],
     "edges": [
-        "Assault ===[engineering]===> Brigades: Assault",
         "Capitol ===[hill,]===> Denver: The",
         "Reggie ===[sears:]===> Reggie King",
         "Stepanavan ===[dendropark:]===> Officially Sochut",
@@ -251,6 +250,7 @@
         "Was ===[canada's]===> only full-time",
         "Pagham ===[cricket]===> Club Ground:",
         "The ===[first]===> recorded club",
-        "Oakdale ===[middle]===> School (Medford,"
+        "Oakdale ===[middle]===> School (Medford,",
+        "Hazel ===[harvey]===> Peace: Hazel"
     ]
 }
