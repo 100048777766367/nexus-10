@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Cup final:",
-        "2019",
         "Blue Hose",
         "Hoshi",
         "Hi: Hoshi",
@@ -99,10 +97,11 @@
         "Oakdale",
         "School (Medford,",
         "Hazel",
-        "Peace: Hazel"
+        "Peace: Hazel",
+        "Haniwa:",
+        "are terracotta"
     ],
     "edges": [
-        "Capitol ===[hill,]===> Denver: The",
         "Reggie ===[sears:]===> Reggie King",
         "Stepanavan ===[dendropark:]===> Officially Sochut",
         "The ===[movies]===> 1959–1974: the",
@@ -251,6 +250,7 @@
         "Pagham ===[cricket]===> Club Ground:",
         "The ===[first]===> recorded club",
         "Oakdale ===[middle]===> School (Medford,",
-        "Hazel ===[harvey]===> Peace: Hazel"
+        "Hazel ===[harvey]===> Peace: Hazel",
+        "Haniwa: ===[haniwa]===> are terracotta"
     ]
 }
