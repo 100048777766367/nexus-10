@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "continued",
-        "Jane",
         "Jane Beale",
         "She",
         "her first",
@@ -99,10 +97,11 @@
         "Arie",
         "Vliet: Arie",
         "Between",
-        "and 1957,"
+        "and 1957,",
+        "Samuel",
+        "House (East"
     ],
     "edges": [
-        "Not: ===[\"do]===> Not\" song",
         "Bom ===[jesus]===> das Selvas:",
         "Strong-willed ===[pig:]===> The Strong-Willed",
         "Six ===[des]===> Eaux Froides:",
@@ -251,6 +250,7 @@
         "Haniwa: ===[haniwa]===> are terracotta",
         "Unshū-hirata ===[station:]===> Unshū-Hirata Station",
         "Arie ===[van]===> Vliet: Arie",
-        "Between ===[1934]===> and 1957,"
+        "Between ===[1934]===> and 1957,",
+        "Samuel ===[smith]===> House (East"
     ]
 }
