@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Blue Hose",
-        "Hoshi",
         "Hi: Hoshi",
         "Timeline",
         "2019–2020 Hong",
@@ -99,10 +97,11 @@
         "Hazel",
         "Peace: Hazel",
         "Haniwa:",
-        "are terracotta"
+        "are terracotta",
+        "Unshū-hirata",
+        "Unshū-Hirata Station"
     ],
     "edges": [
-        "Reggie ===[sears:]===> Reggie King",
         "Stepanavan ===[dendropark:]===> Officially Sochut",
         "The ===[movies]===> 1959–1974: the",
         "Not: ===[\"do]===> Not\" song",
@@ -251,6 +250,7 @@
         "The ===[first]===> recorded club",
         "Oakdale ===[middle]===> School (Medford,",
         "Hazel ===[harvey]===> Peace: Hazel",
-        "Haniwa: ===[haniwa]===> are terracotta"
+        "Haniwa: ===[haniwa]===> are terracotta",
+        "Unshū-hirata ===[station:]===> Unshū-Hirata Station"
     ]
 }
