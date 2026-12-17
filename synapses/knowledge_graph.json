@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Hi: Hoshi",
-        "Timeline",
-        "2019–2020 Hong",
-        "The",
         "continued",
         "Jane",
         "Jane Beale",
@@ -99,11 +95,13 @@
         "Haniwa:",
         "are terracotta",
         "Unshū-hirata",
-        "Unshū-Hirata Station"
+        "Unshū-Hirata Station",
+        "Arie",
+        "Vliet: Arie",
+        "Between",
+        "and 1957,"
     ],
     "edges": [
-        "Stepanavan ===[dendropark:]===> Officially Sochut",
-        "The ===[movies]===> 1959–1974: the",
         "Not: ===[\"do]===> Not\" song",
         "Bom ===[jesus]===> das Selvas:",
         "Strong-willed ===[pig:]===> The Strong-Willed",
@@ -251,6 +249,8 @@
         "Oakdale ===[middle]===> School (Medford,",
         "Hazel ===[harvey]===> Peace: Hazel",
         "Haniwa: ===[haniwa]===> are terracotta",
-        "Unshū-hirata ===[station:]===> Unshū-Hirata Station"
+        "Unshū-hirata ===[station:]===> Unshū-Hirata Station",
+        "Arie ===[van]===> Vliet: Arie",
+        "Between ===[1934]===> and 1957,"
     ]
 }
