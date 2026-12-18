@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "her first",
-        "Reynard",
         "The Reynard",
         "Newport–sunshine",
         "line: The",
@@ -99,10 +97,11 @@
         "Samuel",
         "House (East",
         "The",
-        "Sergeant Grischa"
+        "Sergeant Grischa",
+        "Shimon",
+        "British-born archaeologist"
     ],
     "edges": [
-        "Strong-willed ===[pig:]===> The Strong-Willed",
         "Six ===[des]===> Eaux Froides:",
         "Battle ===[minorca]===> (1939): The",
         "Undead ===[indeed:]===> Undead Indeed",
@@ -251,6 +250,7 @@
         "Arie ===[van]===> Vliet: Arie",
         "Between ===[1934]===> and 1957,",
         "Samuel ===[smith]===> House (East",
-        "The ===[case]===> Sergeant Grischa"
+        "The ===[case]===> Sergeant Grischa",
+        "Shimon ===[gibson]===> British-born archaeologist"
     ]
 }
