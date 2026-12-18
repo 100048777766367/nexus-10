@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Jane Beale",
-        "She",
         "her first",
         "Reynard",
         "The Reynard",
@@ -99,10 +97,11 @@
         "Between",
         "and 1957,",
         "Samuel",
-        "House (East"
+        "House (East",
+        "The",
+        "Sergeant Grischa"
     ],
     "edges": [
-        "Bom ===[jesus]===> das Selvas:",
         "Strong-willed ===[pig:]===> The Strong-Willed",
         "Six ===[des]===> Eaux Froides:",
         "Battle ===[minorca]===> (1939): The",
@@ -251,6 +250,7 @@
         "Unshū-hirata ===[station:]===> Unshū-Hirata Station",
         "Arie ===[van]===> Vliet: Arie",
         "Between ===[1934]===> and 1957,",
-        "Samuel ===[smith]===> House (East"
+        "Samuel ===[smith]===> House (East",
+        "The ===[case]===> Sergeant Grischa"
     ]
 }
