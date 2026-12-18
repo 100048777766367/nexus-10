@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "station",
-        "Cong",
         "FC–Hanoi rivalry:",
         "Secukinumab:",
         "sold under",
@@ -99,10 +97,11 @@
         "Antonio",
         "Antonio Tavaris",
         "Known",
-        "initials \"AB\","
+        "initials \"AB\",",
+        "Speeds:",
+        "V-speeds are"
     ],
     "edges": [
-        "Undead ===[indeed:]===> Undead Indeed",
         "Was ===[recorded]===> Rupla Club,",
         "Pilcher ===[rawlins:]===> Pilcher Rawlins",
         "Cranbrook, ===[british]===> Columbia: Cranbrook",
@@ -251,6 +250,7 @@
         "The ===[case]===> Sergeant Grischa",
         "Shimon ===[gibson]===> British-born archaeologist",
         "Antonio ===[brown:]===> Antonio Tavaris",
-        "Known ===[his]===> initials \"AB\","
+        "Known ===[his]===> initials \"AB\",",
+        "Speeds: ===[aviation,]===> V-speeds are"
     ]
 }
