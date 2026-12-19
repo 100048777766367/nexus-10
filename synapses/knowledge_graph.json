@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Neufelderkoog:",
-        "municipality the",
         "Diospyros",
         "Diospyros kurzii",
         "Grows",
@@ -99,10 +97,11 @@
         "synaesthesia perceptual",
         "Coffee",
         "(video game):",
-        "released January"
+        "released January",
+        "Hindsiclava",
+        "Hindsiclava perspirata"
     ],
     "edges": [
-        "Erlanger ===[new]===> Sombrero Phosphate",
         "Yugoslav ===[army]===> (basketball team):",
         "Was ===[the]===> basketball section",
         "Lucia ===[gai:]===> Lucia Gai",
@@ -251,6 +250,7 @@
         "Tributary ===[stevens]===> Creek, itself",
         "Synesthesia: ===[synesthesia]===> synaesthesia perceptual",
         "Coffee ===[talk]===> (video game):",
-        "The ===[game]===> released January"
+        "The ===[game]===> released January",
+        "Hindsiclava ===[perspirata:]===> Hindsiclava perspirata"
     ]
 }
