@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "television",
-        "Pointe-claire:",
-        "Quebec local",
         "Neufelderkoog:",
         "municipality the",
         "Diospyros",
@@ -99,11 +96,12 @@
         "Tributary",
         "Creek, itself",
         "Synesthesia:",
-        "synaesthesia perceptual"
+        "synaesthesia perceptual",
+        "Coffee",
+        "(video game):",
+        "released January"
     ],
     "edges": [
-        "Lushnjë: ===[lushnjë]===> city and",
-        "The ===[municipality's]===> population 63,135",
         "Erlanger ===[new]===> Sombrero Phosphate",
         "Yugoslav ===[army]===> (basketball team):",
         "Was ===[the]===> basketball section",
@@ -251,6 +249,8 @@
         "Monument ===[garibaldi]===> (Rome): The",
         "Spring ===[creek]===> (Macon County,",
         "Tributary ===[stevens]===> Creek, itself",
-        "Synesthesia: ===[synesthesia]===> synaesthesia perceptual"
+        "Synesthesia: ===[synesthesia]===> synaesthesia perceptual",
+        "Coffee ===[talk]===> (video game):",
+        "The ===[game]===> released January"
     ]
 }
