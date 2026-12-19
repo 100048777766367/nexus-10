@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "sold under",
-        "Pacenotes:",
-        "pacenotes are",
-        "Dhanya",
         "Varghese: Dhanya",
         "Her",
         "television",
@@ -99,11 +95,13 @@
         "Speeds:",
         "V-speeds are",
         "Monument",
-        "(Rome): The"
+        "(Rome): The",
+        "Spring",
+        "(Macon County,",
+        "Tributary",
+        "Creek, itself"
     ],
     "edges": [
-        "Pilcher ===[rawlins:]===> Pilcher Rawlins",
-        "Cranbrook, ===[british]===> Columbia: Cranbrook",
         "Mi) ===[southwest]===> the conflue",
         "Lushnjë: ===[lushnjë]===> city and",
         "The ===[municipality's]===> population 63,135",
@@ -251,6 +249,8 @@
         "Antonio ===[brown:]===> Antonio Tavaris",
         "Known ===[his]===> initials \"AB\",",
         "Speeds: ===[aviation,]===> V-speeds are",
-        "Monument ===[garibaldi]===> (Rome): The"
+        "Monument ===[garibaldi]===> (Rome): The",
+        "Spring ===[creek]===> (Macon County,",
+        "Tributary ===[stevens]===> Creek, itself"
     ]
 }
