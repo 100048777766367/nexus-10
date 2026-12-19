@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Varghese: Dhanya",
-        "Her",
         "television",
         "Pointe-claire:",
         "Quebec local",
@@ -99,10 +97,11 @@
         "Spring",
         "(Macon County,",
         "Tributary",
-        "Creek, itself"
+        "Creek, itself",
+        "Synesthesia:",
+        "synaesthesia perceptual"
     ],
     "edges": [
-        "Mi) ===[southwest]===> the conflue",
         "Lushnjë: ===[lushnjë]===> city and",
         "The ===[municipality's]===> population 63,135",
         "Erlanger ===[new]===> Sombrero Phosphate",
@@ -251,6 +250,7 @@
         "Speeds: ===[aviation,]===> V-speeds are",
         "Monument ===[garibaldi]===> (Rome): The",
         "Spring ===[creek]===> (Macon County,",
-        "Tributary ===[stevens]===> Creek, itself"
+        "Tributary ===[stevens]===> Creek, itself",
+        "Synesthesia: ===[synesthesia]===> synaesthesia perceptual"
     ]
 }
