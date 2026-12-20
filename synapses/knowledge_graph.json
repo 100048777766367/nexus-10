@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Twigs",
-        "black",
         "Przęsławek:",
         "village the",
         "Gentile",
@@ -99,10 +97,11 @@
         "Live",
         "11, 1968:",
         "Lovecraft",
-        "was released"
+        "was released",
+        "Nova",
+        "Nova Lacerda"
     ],
     "edges": [
-        "Lucia ===[gai:]===> Lucia Gai",
         "She ===[plays]===> Prop for",
         "Katka ===[zupančič:]===> Belokranjka Katka",
         "She ===[primarily]===> wrote Slovene-language",
@@ -251,6 +250,7 @@
         "The ===[game]===> released January",
         "Hindsiclava ===[perspirata:]===> Hindsiclava perspirata",
         "Live ===[may]===> 11, 1968:",
-        "Lovecraft ===[and]===> was released"
+        "Lovecraft ===[and]===> was released",
+        "Nova ===[lacerda:]===> Nova Lacerda"
     ]
 }
