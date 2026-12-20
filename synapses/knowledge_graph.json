@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Przęsławek:",
-        "village the",
-        "Gentile",
-        "Gentile Budrioli,",
         "Harry",
         "(athlete): John",
         "Competed",
@@ -99,11 +95,13 @@
         "Lovecraft",
         "was released",
         "Nova",
-        "Nova Lacerda"
+        "Nova Lacerda",
+        "Heteropsis",
+        "Heteropsis elisi,",
+        "Found",
+        "Sierra Leone,"
     ],
     "edges": [
-        "She ===[plays]===> Prop for",
-        "Katka ===[zupančič:]===> Belokranjka Katka",
         "She ===[primarily]===> wrote Slovene-language",
         "Cora ===[weiss:]===> Cora Weiss",
         "Through ===[her]===> membership and",
@@ -251,6 +249,8 @@
         "Hindsiclava ===[perspirata:]===> Hindsiclava perspirata",
         "Live ===[may]===> 11, 1968:",
         "Lovecraft ===[and]===> was released",
-        "Nova ===[lacerda:]===> Nova Lacerda"
+        "Nova ===[lacerda:]===> Nova Lacerda",
+        "Heteropsis ===[elisi:]===> Heteropsis elisi,",
+        "Found ===[guinea,]===> Sierra Leone,"
     ]
 }
