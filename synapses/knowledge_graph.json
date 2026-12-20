@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Diospyros",
-        "Diospyros kurzii",
-        "Grows",
-        "(100 ft)",
         "Twigs",
         "black",
         "Przęsławek:",
@@ -99,11 +95,13 @@
         "(video game):",
         "released January",
         "Hindsiclava",
-        "Hindsiclava perspirata"
+        "Hindsiclava perspirata",
+        "Live",
+        "11, 1968:",
+        "Lovecraft",
+        "was released"
     ],
     "edges": [
-        "Yugoslav ===[army]===> (basketball team):",
-        "Was ===[the]===> basketball section",
         "Lucia ===[gai:]===> Lucia Gai",
         "She ===[plays]===> Prop for",
         "Katka ===[zupančič:]===> Belokranjka Katka",
@@ -251,6 +249,8 @@
         "Synesthesia: ===[synesthesia]===> synaesthesia perceptual",
         "Coffee ===[talk]===> (video game):",
         "The ===[game]===> released January",
-        "Hindsiclava ===[perspirata:]===> Hindsiclava perspirata"
+        "Hindsiclava ===[perspirata:]===> Hindsiclava perspirata",
+        "Live ===[may]===> 11, 1968:",
+        "Lovecraft ===[and]===> was released"
     ]
 }
