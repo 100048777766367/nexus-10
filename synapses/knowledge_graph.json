@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Harry",
-        "(athlete): John",
         "Competed",
         "3000 steeplechase",
         "Bakewell",
@@ -99,10 +97,11 @@
         "Heteropsis",
         "Heteropsis elisi,",
         "Found",
-        "Sierra Leone,"
+        "Sierra Leone,",
+        "Milverton,",
+        "Milverton village"
     ],
     "edges": [
-        "She ===[primarily]===> wrote Slovene-language",
         "Cora ===[weiss:]===> Cora Weiss",
         "Through ===[her]===> membership and",
         "Moe ===[meguro:]===> Moe Meguro",
@@ -251,6 +250,7 @@
         "Lovecraft ===[and]===> was released",
         "Nova ===[lacerda:]===> Nova Lacerda",
         "Heteropsis ===[elisi:]===> Heteropsis elisi,",
-        "Found ===[guinea,]===> Sierra Leone,"
+        "Found ===[guinea,]===> Sierra Leone,",
+        "Milverton, ===[somerset:]===> Milverton village"
     ]
 }
