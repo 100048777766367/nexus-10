@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Competed",
-        "3000 steeplechase",
-        "Bakewell",
         "station: Bakewell",
         "Was",
         "the",
@@ -99,11 +96,12 @@
         "Found",
         "Sierra Leone,",
         "Milverton,",
-        "Milverton village"
+        "Milverton village",
+        "Stressed",
+        "bridge: stressed",
+        "cable"
     ],
     "edges": [
-        "Cora ===[weiss:]===> Cora Weiss",
-        "Through ===[her]===> membership and",
         "Moe ===[meguro:]===> Moe Meguro",
         "She ===[was]===> born November",
         "Hooge ===[mierde:]===> Hooge Mierde",
@@ -251,6 +249,8 @@
         "Nova ===[lacerda:]===> Nova Lacerda",
         "Heteropsis ===[elisi:]===> Heteropsis elisi,",
         "Found ===[guinea,]===> Sierra Leone,",
-        "Milverton, ===[somerset:]===> Milverton village"
+        "Milverton, ===[somerset:]===> Milverton village",
+        "Stressed ===[ribbon]===> bridge: stressed",
+        "The ===[suspension]===> cable"
     ]
 }
