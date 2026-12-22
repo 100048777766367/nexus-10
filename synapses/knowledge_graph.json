@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Fontainebleau–Avon railway",
-        "kilometric",
-        "Patrick",
-        "Patrick Brammall",
         "Best",
         "for his",
         "Ottopasuuna",
@@ -99,11 +95,13 @@
         "Blue",
         "(1934 song):",
         "Willem",
-        "Leen: Willem"
+        "Leen: Willem",
+        "Saint",
+        "Church, Losiach:",
+        "Architectural",
+        "local"
     ],
     "edges": [
-        "Hooge ===[mierde:]===> Hooge Mierde",
-        "Hasora ===[vitta:]===> Hasora vitta,",
         "N'toko: ===[miha]===> Blažič, better",
         "Taste ===[vengeance:]===> Taste Vengeance,",
         "Efn: ===[eric]===> Fernando Narciandi,",
@@ -251,6 +249,8 @@
         "Stressed ===[ribbon]===> bridge: stressed",
         "The ===[suspension]===> cable",
         "Blue ===[moon]===> (1934 song):",
-        "Willem ===[van]===> Leen: Willem"
+        "Willem ===[van]===> Leen: Willem",
+        "Saint ===[anthony]===> Church, Losiach:",
+        "Architectural ===[monument]===> local"
     ]
 }
