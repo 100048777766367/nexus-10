@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "the",
-        "Fontainebleau–avon",
         "Fontainebleau–Avon railway",
         "kilometric",
         "Patrick",
@@ -99,10 +97,11 @@
         "bridge: stressed",
         "cable",
         "Blue",
-        "(1934 song):"
+        "(1934 song):",
+        "Willem",
+        "Leen: Willem"
     ],
     "edges": [
-        "She ===[was]===> born November",
         "Hooge ===[mierde:]===> Hooge Mierde",
         "Hasora ===[vitta:]===> Hasora vitta,",
         "N'toko: ===[miha]===> Blažič, better",
@@ -251,6 +250,7 @@
         "Milverton, ===[somerset:]===> Milverton village",
         "Stressed ===[ribbon]===> bridge: stressed",
         "The ===[suspension]===> cable",
-        "Blue ===[moon]===> (1934 song):"
+        "Blue ===[moon]===> (1934 song):",
+        "Willem ===[van]===> Leen: Willem"
     ]
 }
