@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Best",
-        "for his",
         "Ottopasuuna",
         "Ottopasuuna the",
         "for the",
@@ -99,10 +97,11 @@
         "Saint",
         "Church, Losiach:",
         "Architectural",
-        "local"
+        "local",
+        "Roman",
+        "Diocese Killaloe:"
     ],
     "edges": [
-        "N'toko: ===[miha]===> Blažič, better",
         "Taste ===[vengeance:]===> Taste Vengeance,",
         "Efn: ===[eric]===> Fernando Narciandi,",
         "Rondo ===[minor]===> (Bruckner): The",
@@ -251,6 +250,7 @@
         "Blue ===[moon]===> (1934 song):",
         "Willem ===[van]===> Leen: Willem",
         "Saint ===[anthony]===> Church, Losiach:",
-        "Architectural ===[monument]===> local"
+        "Architectural ===[monument]===> local",
+        "Roman ===[catholic]===> Diocese Killaloe:"
     ]
 }
