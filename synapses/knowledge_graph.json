@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Ottopasuuna",
-        "Ottopasuuna the",
         "for the",
         "Strega",
         "The Strega",
@@ -99,10 +97,11 @@
         "Architectural",
         "local",
         "Roman",
-        "Diocese Killaloe:"
+        "Diocese Killaloe:",
+        "Sally",
+        "song written"
     ],
     "edges": [
-        "Taste ===[vengeance:]===> Taste Vengeance,",
         "Efn: ===[eric]===> Fernando Narciandi,",
         "Rondo ===[minor]===> (Bruckner): The",
         "Was ===[written]===> 1862",
@@ -251,6 +250,7 @@
         "Willem ===[van]===> Leen: Willem",
         "Saint ===[anthony]===> Church, Losiach:",
         "Architectural ===[monument]===> local",
-        "Roman ===[catholic]===> Diocese Killaloe:"
+        "Roman ===[catholic]===> Diocese Killaloe:",
+        "Sally ===[\"sally]===> song written"
     ]
 }
