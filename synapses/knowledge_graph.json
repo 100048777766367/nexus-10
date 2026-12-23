@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "The Strega",
-        "Has",
-        "awarded annually",
-        "Jones",
         "United States",
         "Veteran",
         "War was",
@@ -99,11 +95,13 @@
         "Sally",
         "song written",
         "Pipefitter:",
-        "steamfitter, tradesman"
+        "steamfitter, tradesman",
+        "Industries:",
+        "Holdings, Inc",
+        "American",
+        "and distributor"
     ],
     "edges": [
-        "Rondo ===[minor]===> (Bruckner): The",
-        "Was ===[written]===> 1862",
         "Tim ===[melville:]===> Timothy Macgill",
         "Has ===[previously]===> played",
         "Kei ===[satō]===> (politician): Kei",
@@ -251,6 +249,8 @@
         "Architectural ===[monument]===> local",
         "Roman ===[catholic]===> Diocese Killaloe:",
         "Sally ===[\"sally]===> song written",
-        "Pipefitter: ===[pipefitter,]===> steamfitter, tradesman"
+        "Pipefitter: ===[pipefitter,]===> steamfitter, tradesman",
+        "Industries: ===[industries]===> Holdings, Inc",
+        "American ===[manufacturer]===> and distributor"
     ]
 }
