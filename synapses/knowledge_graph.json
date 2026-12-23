@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "for the",
-        "Strega",
         "The Strega",
         "Has",
         "awarded annually",
@@ -99,10 +97,11 @@
         "Roman",
         "Diocese Killaloe:",
         "Sally",
-        "song written"
+        "song written",
+        "Pipefitter:",
+        "steamfitter, tradesman"
     ],
     "edges": [
-        "Efn: ===[eric]===> Fernando Narciandi,",
         "Rondo ===[minor]===> (Bruckner): The",
         "Was ===[written]===> 1862",
         "Tim ===[melville:]===> Timothy Macgill",
@@ -251,6 +250,7 @@
         "Saint ===[anthony]===> Church, Losiach:",
         "Architectural ===[monument]===> local",
         "Roman ===[catholic]===> Diocese Killaloe:",
-        "Sally ===[\"sally]===> song written"
+        "Sally ===[\"sally]===> song written",
+        "Pipefitter: ===[pipefitter,]===> steamfitter, tradesman"
     ]
 }
