@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hope",
-        "Lady Peace",
         "third single",
         "Guoduxi",
         "Guoduxi station",
@@ -99,10 +97,11 @@
         "Was",
         "Japan's",
         "Poppy",
-        "Road: Poppy"
+        "Road: Poppy",
+        "2020",
+        "nouveau cinéma:"
     ],
     "edges": [
-        "Mashallah ===[ibn]===> Athari: Māshāʾallāh",
         "Francisco ===[alía]===> Miranda: Francisco",
         "Has ===[focused]===> the study",
         "Gua ===[musang]===> (federal constituency):",
@@ -251,6 +250,7 @@
         "American ===[manufacturer]===> and distributor",
         "Fumio ===[nanri:]===> Fumio Nanri",
         "Was ===[one]===> Japan's",
-        "Poppy ===[the]===> Road: Poppy"
+        "Poppy ===[the]===> Road: Poppy",
+        "2020 ===[festival]===> nouveau cinéma:"
     ]
 }
