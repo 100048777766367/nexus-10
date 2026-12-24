@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "United States",
-        "Veteran",
-        "War was",
-        "World",
         "(film): World",
         "stars John",
         "Hope",
@@ -99,11 +95,13 @@
         "Industries:",
         "Holdings, Inc",
         "American",
-        "and distributor"
+        "and distributor",
+        "Fumio",
+        "Fumio Nanri",
+        "Was",
+        "Japan's"
     ],
     "edges": [
-        "Tim ===[melville:]===> Timothy Macgill",
-        "Has ===[previously]===> played",
         "Kei ===[satō]===> (politician): Kei",
         "Mashallah ===[ibn]===> Athari: Māshāʾallāh",
         "Francisco ===[alía]===> Miranda: Francisco",
@@ -251,6 +249,8 @@
         "Sally ===[\"sally]===> song written",
         "Pipefitter: ===[pipefitter,]===> steamfitter, tradesman",
         "Industries: ===[industries]===> Holdings, Inc",
-        "American ===[manufacturer]===> and distributor"
+        "American ===[manufacturer]===> and distributor",
+        "Fumio ===[nanri:]===> Fumio Nanri",
+        "Was ===[one]===> Japan's"
     ]
 }
