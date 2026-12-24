@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "(film): World",
-        "stars John",
         "Hope",
         "Lady Peace",
         "third single",
@@ -99,10 +97,11 @@
         "Fumio",
         "Fumio Nanri",
         "Was",
-        "Japan's"
+        "Japan's",
+        "Poppy",
+        "Road: Poppy"
     ],
     "edges": [
-        "Kei ===[satō]===> (politician): Kei",
         "Mashallah ===[ibn]===> Athari: Māshāʾallāh",
         "Francisco ===[alía]===> Miranda: Francisco",
         "Has ===[focused]===> the study",
@@ -251,6 +250,7 @@
         "Industries: ===[industries]===> Holdings, Inc",
         "American ===[manufacturer]===> and distributor",
         "Fumio ===[nanri:]===> Fumio Nanri",
-        "Was ===[one]===> Japan's"
+        "Was ===[one]===> Japan's",
+        "Poppy ===[the]===> Road: Poppy"
     ]
 }
