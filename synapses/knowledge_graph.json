@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "third single",
-        "Guoduxi",
         "Guoduxi station",
         "Farmers",
         "Merchants Savings",
@@ -99,10 +97,11 @@
         "Poppy",
         "Road: Poppy",
         "2020",
-        "nouveau cinéma:"
+        "nouveau cinéma:",
+        "Morgan",
+        "Frederick Morgan"
     ],
     "edges": [
-        "Francisco ===[alía]===> Miranda: Francisco",
         "Has ===[focused]===> the study",
         "Gua ===[musang]===> (federal constituency):",
         "Hot ===[space]===> Tour: The",
@@ -251,6 +250,7 @@
         "Fumio ===[nanri:]===> Fumio Nanri",
         "Was ===[one]===> Japan's",
         "Poppy ===[the]===> Road: Poppy",
-        "2020 ===[festival]===> nouveau cinéma:"
+        "2020 ===[festival]===> nouveau cinéma:",
+        "Morgan ===[taylor:]===> Frederick Morgan"
     ]
 }
