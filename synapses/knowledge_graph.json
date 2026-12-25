@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Guoduxi station",
-        "Farmers",
         "Merchants Savings",
         "Insan:",
         "(transl",
@@ -99,10 +97,11 @@
         "2020",
         "nouveau cinéma:",
         "Morgan",
-        "Frederick Morgan"
+        "Frederick Morgan",
+        "San",
+        "Department, Misiones:"
     ],
     "edges": [
-        "Has ===[focused]===> the study",
         "Gua ===[musang]===> (federal constituency):",
         "Hot ===[space]===> Tour: The",
         "Gainesville, ===[new]===> York: Gainesville",
@@ -251,6 +250,7 @@
         "Was ===[one]===> Japan's",
         "Poppy ===[the]===> Road: Poppy",
         "2020 ===[festival]===> nouveau cinéma:",
-        "Morgan ===[taylor:]===> Frederick Morgan"
+        "Morgan ===[taylor:]===> Frederick Morgan",
+        "San ===[pedro]===> Department, Misiones:"
     ]
 }
