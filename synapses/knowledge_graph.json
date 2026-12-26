@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Bolaños",
-        "The Bolaños",
         "Stone",
         "Edward Daniel",
         "John",
@@ -99,10 +97,11 @@
         "Cove",
         "stones): cove",
         "Coves",
-        "squ"
+        "squ",
+        "Jure",
+        "Jure Šterk"
     ],
     "edges": [
-        "Benjamin ===[platt:]===> Benjamin Platt",
         "Was ===[the]===> founder the",
         "Rufous-headed ===[parrotbill:]===> The rufous-headed",
         "Combine ===[(enterprise):]===> Combine term",
@@ -251,6 +250,7 @@
         "Moheshkhali ===[upazila:]===> Moheshkhali upazila",
         "Ludwig ===[elsholtz:]===> Ludwig Elsholtz",
         "Cove ===[(standing]===> stones): cove",
-        "Coves ===[are]===> squ"
+        "Coves ===[are]===> squ",
+        "Jure ===[šterk:]===> Jure Šterk"
     ]
 }
