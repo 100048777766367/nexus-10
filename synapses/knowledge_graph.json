@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Benjamin",
-        "Benjamin Sulimani",
-        "Donald",
-        "Goin' Quackers:",
         "Bolaños",
         "The Bolaños",
         "Stone",
@@ -99,11 +95,13 @@
         "Moheshkhali",
         "Moheshkhali upazila",
         "Ludwig",
-        "Ludwig Elsholtz"
+        "Ludwig Elsholtz",
+        "Cove",
+        "stones): cove",
+        "Coves",
+        "squ"
     ],
     "edges": [
-        "Gainesville, ===[new]===> York: Gainesville",
-        "The ===[population]===> was 2,333",
         "Benjamin ===[platt:]===> Benjamin Platt",
         "Was ===[the]===> founder the",
         "Rufous-headed ===[parrotbill:]===> The rufous-headed",
@@ -251,6 +249,8 @@
         "Morgan ===[taylor:]===> Frederick Morgan",
         "San ===[pedro]===> Department, Misiones:",
         "Moheshkhali ===[upazila:]===> Moheshkhali upazila",
-        "Ludwig ===[elsholtz:]===> Ludwig Elsholtz"
+        "Ludwig ===[elsholtz:]===> Ludwig Elsholtz",
+        "Cove ===[(standing]===> stones): cove",
+        "Coves ===[are]===> squ"
     ]
 }
