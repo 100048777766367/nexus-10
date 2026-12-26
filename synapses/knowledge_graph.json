@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "Stone",
-        "Edward Daniel",
-        "John",
-        "(aviation artist):",
-        "only full-time",
-        "Pagham",
         "Club Ground:",
         "recorded club",
         "Oakdale",
@@ -99,12 +93,15 @@
         "Coves",
         "squ",
         "Jure",
-        "Jure Šterk"
+        "Jure Šterk",
+        "Alexander",
+        "Alexander Razeghi",
+        "Has",
+        "ATP singles",
+        "1,217",
+        "Novemb"
     ],
     "edges": [
-        "Was ===[the]===> founder the",
-        "Rufous-headed ===[parrotbill:]===> The rufous-headed",
-        "Combine ===[(enterprise):]===> Combine term",
         "Racket ===[attack:]===> Racket Attack",
         "Was ===[released]===> Japan Moero!!",
         "Marriage ===[act]===> 1949: The",
@@ -251,6 +248,9 @@
         "Ludwig ===[elsholtz:]===> Ludwig Elsholtz",
         "Cove ===[(standing]===> stones): cove",
         "Coves ===[are]===> squ",
-        "Jure ===[šterk:]===> Jure Šterk"
+        "Jure ===[šterk:]===> Jure Šterk",
+        "Alexander ===[razeghi:]===> Alexander Razeghi",
+        "Has ===[career-high]===> ATP singles",
+        "1,217 ===[achieved]===> Novemb"
     ]
 }
