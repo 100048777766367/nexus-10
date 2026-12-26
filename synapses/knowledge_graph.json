@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "(transl",
-        "Human)",
         "Benjamin",
         "Benjamin Sulimani",
         "Donald",
@@ -99,10 +97,11 @@
         "San",
         "Department, Misiones:",
         "Moheshkhali",
-        "Moheshkhali upazila"
+        "Moheshkhali upazila",
+        "Ludwig",
+        "Ludwig Elsholtz"
     ],
     "edges": [
-        "Hot ===[space]===> Tour: The",
         "Gainesville, ===[new]===> York: Gainesville",
         "The ===[population]===> was 2,333",
         "Benjamin ===[platt:]===> Benjamin Platt",
@@ -251,6 +250,7 @@
         "2020 ===[festival]===> nouveau cinéma:",
         "Morgan ===[taylor:]===> Frederick Morgan",
         "San ===[pedro]===> Department, Misiones:",
-        "Moheshkhali ===[upazila:]===> Moheshkhali upazila"
+        "Moheshkhali ===[upazila:]===> Moheshkhali upazila",
+        "Ludwig ===[elsholtz:]===> Ludwig Elsholtz"
     ]
 }
