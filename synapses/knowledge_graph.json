@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Oakdale",
-        "School (Medford,",
         "Hazel",
         "Peace: Hazel",
         "Haniwa:",
@@ -99,10 +97,11 @@
         "1,217",
         "Novemb",
         "Buddha,",
-        "Buddha unincorporated"
+        "Buddha unincorporated",
+        "Abbotsford",
+        "Secondary School:"
     ],
     "edges": [
-        "Was ===[released]===> Japan Moero!!",
         "Marriage ===[act]===> 1949: The",
         "William ===[lyon]===> Mackenzie King:",
         "Kill ===[house:]===> kill house",
@@ -251,6 +250,7 @@
         "Alexander ===[razeghi:]===> Alexander Razeghi",
         "Has ===[career-high]===> ATP singles",
         "1,217 ===[achieved]===> Novemb",
-        "Buddha, ===[indiana:]===> Buddha unincorporated"
+        "Buddha, ===[indiana:]===> Buddha unincorporated",
+        "Abbotsford ===[senior]===> Secondary School:"
     ]
 }
