@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Vliet: Arie",
-        "Between",
-        "and 1957,",
         "Samuel",
         "House (East",
         "The",
@@ -99,11 +96,12 @@
         "Catharines,",
         "Canada",
         "They",
-        "the Easte"
+        "the Easte",
+        "Siskin",
+        "Siskin American-bred",
+        "the best"
     ],
     "edges": [
-        "Hal ===[hf-73:]===> The HF-73,",
-        "Holding ===[(aeronautics):]===> aviation, holding",
         "Shyampur ===[assembly]===> constituency: Shyampur",
         "West ===[water]===> Reservoir: West",
         "Carex ===[illota:]===> Carex illota",
@@ -251,6 +249,8 @@
         "Catharines ===[falcons]===> (1968): The",
         "Catharines ===[falcons]===> are junior",
         "Catharines, ===[ontario,]===> Canada",
-        "They ===[play]===> the Easte"
+        "They ===[play]===> the Easte",
+        "Siskin ===[(horse):]===> Siskin American-bred",
+        "Was ===[one]===> the best"
     ]
 }
