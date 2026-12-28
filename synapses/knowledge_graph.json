@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "The",
-        "Sergeant Grischa",
-        "Shimon",
-        "British-born archaeologist",
         "Antonio",
         "Antonio Tavaris",
         "Known",
@@ -99,11 +95,13 @@
         "Siskin American-bred",
         "the best",
         "Nuli:",
-        "Nuli, Nuloi"
+        "Nuli, Nuloi",
+        "Sherman",
+        "Sherman Day",
+        "Helped",
+        "the progenitor"
     ],
     "edges": [
-        "West ===[water]===> Reservoir: West",
-        "Carex ===[illota:]===> Carex illota",
         "Native ===[western]===> North America,",
         "Sehnsucht: ===[sehnsucht]===> German noun",
         "Some ===[psychologists]===> use the",
@@ -251,6 +249,8 @@
         "They ===[play]===> the Easte",
         "Siskin ===[(horse):]===> Siskin American-bred",
         "Was ===[one]===> the best",
-        "Nuli: ===[the]===> Nuli, Nuloi"
+        "Nuli: ===[the]===> Nuli, Nuloi",
+        "Sherman ===[day:]===> Sherman Day",
+        "Helped ===[organize]===> the progenitor"
     ]
 }
