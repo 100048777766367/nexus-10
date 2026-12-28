@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Samuel",
-        "House (East",
         "The",
         "Sergeant Grischa",
         "Shimon",
@@ -99,10 +97,11 @@
         "the Easte",
         "Siskin",
         "Siskin American-bred",
-        "the best"
+        "the best",
+        "Nuli:",
+        "Nuli, Nuloi"
     ],
     "edges": [
-        "Shyampur ===[assembly]===> constituency: Shyampur",
         "West ===[water]===> Reservoir: West",
         "Carex ===[illota:]===> Carex illota",
         "Native ===[western]===> North America,",
@@ -251,6 +250,7 @@
         "Catharines, ===[ontario,]===> Canada",
         "They ===[play]===> the Easte",
         "Siskin ===[(horse):]===> Siskin American-bred",
-        "Was ===[one]===> the best"
+        "Was ===[one]===> the best",
+        "Nuli: ===[the]===> Nuli, Nuloi"
     ]
 }
