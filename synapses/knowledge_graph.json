@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Known",
-        "initials \"AB\",",
         "Speeds:",
         "V-speeds are",
         "Monument",
@@ -99,10 +97,11 @@
         "Helped",
         "the progenitor",
         "Aaron",
-        "Aaron Patrick"
+        "Aaron Patrick",
+        "Mecard",
+        "code): MeCard"
     ],
     "edges": [
-        "Sehnsucht: ===[sehnsucht]===> German noun",
         "Some ===[psychologists]===> use the",
         "Faisal–weizmann ===[agreement:]===> The Faisal–Weizmann",
         "Ross ===[newhan:]===> Ross Newhan",
@@ -251,6 +250,7 @@
         "Nuli: ===[the]===> Nuli, Nuloi",
         "Sherman ===[day:]===> Sherman Day",
         "Helped ===[organize]===> the progenitor",
-        "Aaron ===[titus:]===> Aaron Patrick"
+        "Aaron ===[titus:]===> Aaron Patrick",
+        "Mecard ===[(qr]===> code): MeCard"
     ]
 }
