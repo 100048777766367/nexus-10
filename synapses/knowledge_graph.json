@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Antonio",
-        "Antonio Tavaris",
         "Known",
         "initials \"AB\",",
         "Speeds:",
@@ -99,10 +97,11 @@
         "Sherman",
         "Sherman Day",
         "Helped",
-        "the progenitor"
+        "the progenitor",
+        "Aaron",
+        "Aaron Patrick"
     ],
     "edges": [
-        "Native ===[western]===> North America,",
         "Sehnsucht: ===[sehnsucht]===> German noun",
         "Some ===[psychologists]===> use the",
         "Faisal–weizmann ===[agreement:]===> The Faisal–Weizmann",
@@ -251,6 +250,7 @@
         "Was ===[one]===> the best",
         "Nuli: ===[the]===> Nuli, Nuloi",
         "Sherman ===[day:]===> Sherman Day",
-        "Helped ===[organize]===> the progenitor"
+        "Helped ===[organize]===> the progenitor",
+        "Aaron ===[titus:]===> Aaron Patrick"
     ]
 }
