@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "Speeds:",
-        "V-speeds are",
-        "Monument",
-        "(Rome): The",
-        "Spring",
-        "(Macon County,",
         "Tributary",
         "Creek, itself",
         "Synesthesia:",
@@ -99,12 +93,15 @@
         "Aaron",
         "Aaron Patrick",
         "Mecard",
-        "code): MeCard"
+        "code): MeCard",
+        "Nottani",
+        "Indian filmmaker",
+        "Created",
+        "first Malayalam",
+        "Also",
+        "Malay"
     ],
     "edges": [
-        "Some ===[psychologists]===> use the",
-        "Faisal–weizmann ===[agreement:]===> The Faisal–Weizmann",
-        "Ross ===[newhan:]===> Ross Newhan",
         "2013 ===[southwest]===> China floods:",
         "Sichuan ===[was]===> the hardes",
         "2024 ===[sunderland]===> City Council",
@@ -251,6 +248,9 @@
         "Sherman ===[day:]===> Sherman Day",
         "Helped ===[organize]===> the progenitor",
         "Aaron ===[titus:]===> Aaron Patrick",
-        "Mecard ===[(qr]===> code): MeCard"
+        "Mecard ===[(qr]===> code): MeCard",
+        "Nottani ===[was]===> Indian filmmaker",
+        "Created ===[the]===> first Malayalam",
+        "Also ===[directed]===> Malay"
     ]
 }
