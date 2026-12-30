@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "released January",
-        "Hindsiclava",
         "Hindsiclava perspirata",
         "Live",
         "11, 1968:",
@@ -99,10 +97,11 @@
         "Goddess)",
         "Indian Telugu-language",
         "Raghavendra",
-        "starring Sobhan"
+        "starring Sobhan",
+        "Edison",
+        "Chicago: Edison"
     ],
     "edges": [
-        "Riau ===[islands:]===> The Riau",
         "Nils ===[daulaire:]===> Nils Daulaire",
         "Armando ===[siri:]===> Armando Siri",
         "Katharine ===[birbalsingh:]===> Katharine Moana",
@@ -251,6 +250,7 @@
         "Also ===[directed]===> Malay",
         "Devatha ===[(1982]===> film): Devatha",
         "Goddess) ===[1982]===> Indian Telugu-language",
-        "Raghavendra ===[rao,]===> starring Sobhan"
+        "Raghavendra ===[rao,]===> starring Sobhan",
+        "Edison ===[park,]===> Chicago: Edison"
     ]
 }
