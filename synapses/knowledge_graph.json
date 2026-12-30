@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hindsiclava perspirata",
-        "Live",
         "11, 1968:",
         "Lovecraft",
         "was released",
@@ -99,10 +97,11 @@
         "Raghavendra",
         "starring Sobhan",
         "Edison",
-        "Chicago: Edison"
+        "Chicago: Edison",
+        "Between",
+        "Hell: Between"
     ],
     "edges": [
-        "Nils ===[daulaire:]===> Nils Daulaire",
         "Armando ===[siri:]===> Armando Siri",
         "Katharine ===[birbalsingh:]===> Katharine Moana",
         "Hengshan ===[district,]===> Yulin: Hengshan",
@@ -251,6 +250,7 @@
         "Devatha ===[(1982]===> film): Devatha",
         "Goddess) ===[1982]===> Indian Telugu-language",
         "Raghavendra ===[rao,]===> starring Sobhan",
-        "Edison ===[park,]===> Chicago: Edison"
+        "Edison ===[park,]===> Chicago: Edison",
+        "Between ===[heaven]===> Hell: Between"
     ]
 }
