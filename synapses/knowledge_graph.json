@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "11, 1968:",
-        "Lovecraft",
         "was released",
         "Nova",
         "Nova Lacerda",
@@ -99,10 +97,11 @@
         "Edison",
         "Chicago: Edison",
         "Between",
-        "Hell: Between"
+        "Hell: Between",
+        "Machon",
+        "Machon Meir"
     ],
     "edges": [
-        "Armando ===[siri:]===> Armando Siri",
         "Katharine ===[birbalsingh:]===> Katharine Moana",
         "Hengshan ===[district,]===> Yulin: Hengshan",
         "Vennes: ===[vennes]===> commune the",
@@ -251,6 +250,7 @@
         "Goddess) ===[1982]===> Indian Telugu-language",
         "Raghavendra ===[rao,]===> starring Sobhan",
         "Edison ===[park,]===> Chicago: Edison",
-        "Between ===[heaven]===> Hell: Between"
+        "Between ===[heaven]===> Hell: Between",
+        "Machon ===[meir:]===> Machon Meir"
     ]
 }
