@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "was released",
-        "Nova",
         "Nova Lacerda",
         "Heteropsis",
         "Heteropsis elisi,",
@@ -99,10 +97,11 @@
         "Between",
         "Hell: Between",
         "Machon",
-        "Machon Meir"
+        "Machon Meir",
+        "The",
+        "(automotive): The"
     ],
     "edges": [
-        "Katharine ===[birbalsingh:]===> Katharine Moana",
         "Hengshan ===[district,]===> Yulin: Hengshan",
         "Vennes: ===[vennes]===> commune the",
         "Rainatou ===[sow:]===> Rainatou Sow",
@@ -251,6 +250,7 @@
         "Raghavendra ===[rao,]===> starring Sobhan",
         "Edison ===[park,]===> Chicago: Edison",
         "Between ===[heaven]===> Hell: Between",
-        "Machon ===[meir:]===> Machon Meir"
+        "Machon ===[meir:]===> Machon Meir",
+        "The ===[club]===> (automotive): The"
     ]
 }
