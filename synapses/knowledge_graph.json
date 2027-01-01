@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Nova Lacerda",
-        "Heteropsis",
         "Heteropsis elisi,",
         "Found",
         "Sierra Leone,",
@@ -99,10 +97,11 @@
         "Machon",
         "Machon Meir",
         "The",
-        "(automotive): The"
+        "(automotive): The",
+        "Kirkless",
+        "and Farmhouse:"
     ],
     "edges": [
-        "Hengshan ===[district,]===> Yulin: Hengshan",
         "Vennes: ===[vennes]===> commune the",
         "Rainatou ===[sow:]===> Rainatou Sow",
         "Bergheim, ===[haut-rhin:]===> Bergheim commune",
@@ -251,6 +250,7 @@
         "Edison ===[park,]===> Chicago: Edison",
         "Between ===[heaven]===> Hell: Between",
         "Machon ===[meir:]===> Machon Meir",
-        "The ===[club]===> (automotive): The"
+        "The ===[club]===> (automotive): The",
+        "Kirkless ===[hall]===> and Farmhouse:"
     ]
 }
