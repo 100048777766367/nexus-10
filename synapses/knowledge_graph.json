@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "bridge: stressed",
-        "cable",
         "Blue",
         "(1934 song):",
         "Willem",
@@ -99,10 +97,11 @@
         "Rabbis,\"",
         "Philadelphia's first",
         "Groton,",
-        "Groton village"
+        "Groton village",
+        "Mary",
+        "Mary Antoinette"
     ],
     "edges": [
-        "Lynnhaven ===[mall:]===> Lynnhaven Mall",
         "The ===[gift]===> Love: Christmas",
         "Baltona: ===[baltona]===> Polish company",
         "Fayette, ===[maine:]===> Fayette town",
@@ -251,6 +250,7 @@
         "Kirkless ===[hall]===> and Farmhouse:",
         "Levinthal: ===[rabbi]===> Bernard Louis",
         "Rabbis,\" ===[built]===> Philadelphia's first",
-        "Groton, ===[suffolk:]===> Groton village"
+        "Groton, ===[suffolk:]===> Groton village",
+        "Mary ===[kerridge:]===> Mary Antoinette"
     ]
 }
